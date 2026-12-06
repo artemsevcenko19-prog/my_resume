@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шевченко — резюме</title>
+  <link rel="icon" href="Img/favicon.png" type="image/png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #edf0eb; color: #20352d; font: 1rem/1.65 "Segoe UI", Arial, sans-serif; }
+    .resume { display: flex; max-width: 1040px; margin: clamp(0px, 6vw, 80px) auto; background: #fffdf8; }
+    .main-content { flex: 1; min-width: 0; padding: clamp(28px, 6vw, 76px); }
+    .sidebar { order: -1; flex: 0 0 33%; min-width: 0; background: #18372d; color: #f8f3e8; padding: clamp(24px, 4vw, 44px); }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1 { font-size: clamp(2.1rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.045em; margin-bottom: 12px; }
+    h2 { font-size: 1.5rem; line-height: 1.25; margin-bottom: 14px; }
+    h3 { font-size: 1.05rem; }
+    .role { color: #466255; font-size: 1.15rem; }
+    .main-content section { margin-top: 30px; padding-top: 23px; border-top: 1px solid #d1dbd2; }
+    .college { margin-top: 6px; }
+    img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    figcaption { margin-top: 10px; font-size: .78rem; line-height: 1.45; color: #dce5d5; }
+    a { color: inherit; text-underline-offset: .15em; }
+    .sidebar h2 { margin-top: 29px; }
+    ul { padding-left: 1.2em; margin: 0; }
+    li + li { margin-top: 5px; }
+    ol { padding-left: 1.3em; margin: 0; }
+    @media (max-width: 680px) {
+      .resume { display: block; margin: 0 auto; }
+      .sidebar img { max-width: 330px; }
+    }
+    @media print {
+      body { background: white; }
+      .resume { margin: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="main-content">
+      <header>
+        <h1>Артем Шевченко</h1>
+        <p class="role">Студент ВСП СТФК НУХТ</p>
+      </header>
+      <section>
+        <h2>Про мене</h2>
+        <p>Граю на гітарі та цікавлюся історією своєї родини.</p>
+      </section>
+      <section>
+        <h2>Освіта</h2>
+        <h3>ВСП СТФК НУХТ</h3>
+        <p class="college">Відокремлений структурний підрозділ «Смілянський технологічний фаховий коледж Національного університету харчових технологій»</p>
+      </section>
+      <section>
+        <h2>Робота з родоводом</h2>
+        <ol>
+          <li>Читаю архівні документи.</li>
+          <li>Шукаю відомості про предків.</li>
+          <li>Доповнюю родинне дерево.</li>
+        </ol>
+      </section>
+    </div>
+    <div class="sidebar">
+      <figure>
+        <img src="Img/guitar.jpg" alt="Акустична гітара на стільці" width="960" height="720">
+        <figcaption>Ілюстративне фото: <a href="https://commons.wikimedia.org/wiki/File:KAY_acoustic_guitar_on_chair.jpg">Timothy Vollmer</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Зменшено розмір.</figcaption>
+      </figure>
+      <h2>Захоплення</h2>
+      <ul>
+        <li>Гра на гітарі</li>
+        <li>Дослідження родоводу</li>
+        <li>Читання архівних документів</li>
+        <li>Створення родинного дерева</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
